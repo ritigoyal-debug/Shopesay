@@ -1,0 +1,398 @@
+/* Remove default browser spacing */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+/* Full screen */
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+}
+
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #ffffff;
+}
+
+
+/* Main App */
+
+.app {
+  width: 100%;
+  min-height: 100vh;
+}
+
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+  width: 100%;
+  height: 85px;
+
+  background-color: #f4f4f4;
+
+  display: flex;
+  align-items: center;
+
+  padding: 0 35px;
+
+  border-bottom: 1px solid #eeeeee;
+}
+
+
+/* Logo */
+
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+  color: #7935e8;
+}
+
+
+/* Navigation */
+
+.nav-links {
+  display: flex;
+
+  gap: 28px;
+
+  margin: auto;
+}
+
+
+.nav-links a {
+  text-decoration: none;
+
+  color: black;
+
+  font-size: 16px;
+}
+
+
+.nav-links a:hover {
+  color: #7935e8;
+}
+
+
+/* Login Button */
+
+.login-btn {
+  background-color: #a238e8;
+
+  color: white;
+
+  border: none;
+
+  border-radius: 6px;
+
+  padding: 12px 25px;
+
+  font-size: 16px;
+
+  cursor: pointer;
+}
+
+
+.login-btn:hover {
+  background-color: #7925c7;
+}
+
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero {
+  width: 100%;
+
+  min-height: 390px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  padding: 40px 7%;
+
+  background-color: #ffffff;
+}
+
+
+/* Hero Text */
+
+.hero-text {
+  max-width: 600px;
+}
+
+
+.hero-text h1 {
+  font-size: 32px;
+
+  margin-bottom: 25px;
+
+  color: #222;
+}
+
+
+.hero-text p {
+  font-size: 18px;
+
+  margin-bottom: 25px;
+
+  color: #555;
+}
+
+
+/* Shop Button */
+
+.shop-btn {
+  background-color: #7935e8;
+
+  color: white;
+
+  border: none;
+
+  border-radius: 6px;
+
+  padding: 13px 25px;
+
+  font-size: 16px;
+
+  cursor: pointer;
+}
+
+
+.shop-btn:hover {
+  background-color: #5f20c7;
+}
+
+
+/* =========================
+   HERO IMAGE
+========================= */
+
+.hero-image {
+  width: 400px;
+
+  height: 300px;
+
+  position: relative;
+}
+
+
+/* Boxes */
+
+.box {
+  position: absolute;
+
+  width: 170px;
+
+  height: 100px;
+
+  border-radius: 20px;
+
+  transform: rotate(45deg);
+}
+
+
+/* Top Box */
+
+.box-top {
+  top: 35px;
+
+  left: 110px;
+
+  background-color: white;
+
+  border: 2px solid #999;
+
+  z-index: 2;
+}
+
+
+/* Bottom Box */
+
+.box-bottom {
+  top: 135px;
+
+  left: 110px;
+
+  background-color: #7935e8;
+
+  border: 2px solid #7935e8;
+
+  z-index: 1;
+}
+
+
+/* =========================
+   PRODUCTS
+========================= */
+
+.products {
+  width: 100%;
+
+  display: grid;
+
+  grid-template-columns: repeat(4, 1fr);
+
+  gap: 5%;
+
+  padding: 30px 5% 40px;
+}
+
+
+/* Product Card */
+
+.product-card {
+  border: 1px solid #ddd;
+
+  border-radius: 6px;
+
+  padding: 12px;
+
+  min-height: 155px;
+
+  background-color: white;
+}
+
+
+/* Category */
+
+.category {
+  color: #555;
+
+  font-size: 14px;
+
+  margin-bottom: 10px;
+}
+
+
+/* Product Name */
+
+.product-card h2 {
+  font-size: 20px;
+
+  margin-bottom: 5px;
+
+  color: #222;
+}
+
+
+/* Price */
+
+.product-card h3 {
+  color: green;
+
+  font-size: 18px;
+
+  margin-bottom: 12px;
+}
+
+
+/* Buy Button */
+
+.buy-btn {
+  background-color: #7935e8;
+
+  color: white;
+
+  border: none;
+
+  border-radius: 4px;
+
+  padding: 8px 14px;
+
+  cursor: pointer;
+}
+
+
+.buy-btn:hover {
+  background-color: #5f20c7;
+}
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+
+/* Tablet */
+
+@media (max-width: 900px) {
+
+  .nav-links {
+    gap: 15px;
+  }
+
+  .hero {
+    padding: 40px;
+  }
+
+  .products {
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 25px;
+  }
+
+}
+
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+  .navbar {
+    height: auto;
+
+    padding: 20px;
+
+    flex-direction: column;
+
+    gap: 20px;
+  }
+
+
+  .nav-links {
+    margin: 0;
+
+    flex-wrap: wrap;
+
+    justify-content: center;
+  }
+
+
+  .hero {
+    flex-direction: column;
+
+    text-align: center;
+
+    padding: 50px 20px;
+  }
+
+
+  .hero-image {
+    margin-top: 40px;
+
+    transform: scale(0.8);
+  }
+
+
+  .products {
+    grid-template-columns: 1fr;
+
+    padding: 30px 20px;
+  }
+
+}
